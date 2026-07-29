@@ -16,7 +16,7 @@ The final project of a Python data analysis course, built around a fixed set of 
 Several parts go beyond what was asked, though, following up on things the data raised — like the pre-2005 tie discovery and the Winnipeg Jets franchise mix-up — rather than stopping at the minimum. The presentation deck itself was also not a required deliverable — added on personal initiative.
 
 ➡️ **[Open the analysis notebooks](notebooks/)** (run in order, 00 → 04)
-➡️ **[Open the presentation](presentation/hockey_team_performance_analysis.pptx)**
+➡️ **[Open the presentation](presentation/PRESENTATION.md)** (readable on GitHub — [.pptx original](presentation/hockey_team_performance_analysis.pptx) also available)
 
 ## Key findings
 
